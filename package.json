@@ -1,0 +1,24 @@
+{
+  "name": "netspecforge-site",
+  "version": "1.0.0",
+  "description": "Static marketing site for NetSpecForge, licensed on-premises network-engineering software (design, size, validate, diagnose, document) — a product of Perfection IT Services (https://perfection-it.com, ABN 25 839 782 423).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CannonFodder151/netspecforge-site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/CannonFodder151/netspecforge-site/issues"
+  },
+  "homepage": "https://github.com/CannonFodder151/netspecforge-site#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1"
+  }
+}

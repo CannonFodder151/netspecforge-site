@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="NetSpecForge pricing — one-time payment, no subscriptions. Pro and Enterprise licenses for network design, sizing and validation.">
-<title>Pricing — NetSpecForge</title>
+<meta name="description" content="NetSpecForge pricing — simple, honest, one-off licenses. Pro $50, Enterprise $200.">
+<title>Pricing | NetSpecForge</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,47 +21,48 @@
       </span>
       <span>NetSpecForge</span>
     </a>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-      <span></span><span></span><span></span>
-    </button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="index.html#features">Features</a></li>
-      <li><a href="#pricing" aria-current="page">Pricing</a></li>
-      <li><a href="index.html#docs">Docs</a></li>
-      <li><a href="https://licensing.netspecforge.perfection-it.com/signin.html" class="btn btn-ghost">Sign In</a></li>
-      <li><a href="https://licensing.netspecforge.perfection-it.com/register.html" class="btn btn-primary">Sign Up</a></li>
-    </ul>
+    <nav aria-label="Primary">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+        <li><a href="docs.html">Docs</a></li>
+        <li><a href="https://licensing.netspecforge.perfection-it.com/signin.html" class="btn btn-ghost">Sign In</a></li>
+        <li><a href="https://licensing.netspecforge.perfection-it.com/register.html" class="btn btn-primary">Sign Up</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
 <main id="main">
-  <section id="pricing" class="hero">
+  <section class="hero" style="padding-top: calc(var(--nav-height) + 4rem);">
     <div class="container hero-inner">
-      <span class="eyebrow reveal">Transparent pricing</span>
-      <h1 class="reveal">Pricing</h1>
-      <p class="subhead reveal">One-time payment. No subscriptions. No surprises.</p>
+      <span class="eyebrow reveal">Simple, honest pricing</span>
+      <h1 class="reveal">Pick a plan. <span class="accent">Upgrade anytime.</span></h1>
+      <p class="subhead reveal">No subscriptions. No seat counting on Pro. One-off payment, perpetual license.</p>
     </div>
-    <div class="hero-glow" aria-hidden="true"></div>
   </section>
 
   <section class="pricing">
     <div class="container">
-      <h2 class="section-title reveal">Simple, honest pricing</h2>
-      <p class="section-sub reveal">Pick a plan. Upgrade anytime.</p>
-      <div class="pricing-grid">
+      <div class="grid pricing-grid">
         <article class="card glass pricing-card reveal">
           <h3>Pro</h3>
           <div class="price"><span class="currency">$</span>50<span class="period"> one-off</span></div>
           <ul>
             <li>Full rule coverage NET-001..020</li>
-            <li>Multiple activations</li>
-            <li>Priority support</li>
-            <li>VLSM, bandwidth, PoE &amp; firewall sizing</li>
+            <li>VLSM, bandwidth, PoE, firewall sizing</li>
             <li>Failure simulation</li>
             <li>PDF &amp; SVG export</li>
+            <li>1 user seat</li>
+            <li>Desktop app (Win/Linux/macOS)</li>
+            <li>License validation &amp; activation</li>
+            <li>Community support</li>
           </ul>
-          <div class="cta reveal"><a class="btn btn-primary" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get License</a></div>
+          <a class="btn btn-outline" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get License</a>
         </article>
         <article class="card glass pricing-card featured reveal">
           <span class="badge">Most popular</span>
@@ -69,77 +70,48 @@
           <div class="price"><span class="currency">$</span>200<span class="period"> one-off</span></div>
           <ul>
             <li>Everything in Pro</li>
-            <li>Team licenses &amp; shared seats</li>
-            <li>White-labelled reporting</li>
-            <li>Dedicated support</li>
-            <li>Custom rule packs</li>
+            <li>Unlimited seats</li>
             <li>SSO &amp; RBAC</li>
+            <li>Priority support</li>
+            <li>Custom rule packs</li>
+            <li>Audit logs &amp; compliance</li>
+            <li>Team collaboration (multi-user editing)</li>
+            <li>Version control (branching, diffing, history)</li>
+            <li>Presentation mode (F5)</li>
           </ul>
-          <div class="cta reveal"><a class="btn btn-primary" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get License</a></div>
+          <a class="btn btn-primary" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get License</a>
         </article>
+      </div>
+
+      <div style="margin-top: 4rem; text-align: center; color: var(--text-muted);">
+        <h3 style="color: var(--text); margin-bottom: 1rem;">What you get with every license</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem; text-align: left;">
+          <div class="card glass">
+            <h4 style="margin-bottom: 0.5rem;">Perpetual License</h4>
+            <p style="font-size: 0.9rem;">Pay once, use forever. No recurring fees.</p>
+          </div>
+          <div class="card glass">
+            <h4 style="margin-bottom: 0.5rem;">Offline-First</h4>
+            <p style="font-size: 0.9rem;">Desktop app works fully offline. Sync when online.</p>
+          </div>
+          <div class="card glass">
+            <h4 style="margin-bottom: 0.5rem;">All Platforms</h4>
+            <p style="font-size: 0.9rem;">Windows, Linux (.deb, .AppImage), macOS.</p>
+          </div>
+          <div class="card glass">
+            <h4 style="margin-bottom: 0.5rem;">Free Updates</h4>
+            <p style="font-size: 0.9rem;">All v0.x updates included. Major versions optional.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="faq" class="faq">
-    <div class="container">
-      <h2 class="section-title reveal">Frequently asked questions</h2>
-      <div class="faq-grid">
-        <div class="faq-item reveal">
-          <button class="faq-btn" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
-            <span>Is this a one-time payment or a subscription?</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="faq-panel" id="faq-1" hidden>
-            <p>One-time payment only. No recurring subscriptions, no hidden fees, no surprise renewals.</p>
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-btn" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
-            <span>How many activations does Pro include?</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="faq-panel" id="faq-2" hidden>
-            <p>Pro includes multiple activations so you can use your license across your work machines. Check the licensing portal for your seat count after purchase.</p>
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-btn" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
-            <span>Can I upgrade from Pro to Enterprise later?</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="faq-panel" id="faq-3" hidden>
-            <p>Yes. Upgrade anytime by paying the difference between your plan and Enterprise. Your existing activations carry over.</p>
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-btn" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
-            <span>What is included in Enterprise team licenses?</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="faq-panel" id="faq-4" hidden>
-            <p>Enterprise covers team licenses with shared seats, white-labelled reporting, dedicated support, custom rule packs, and SSO &amp; RBAC.</p>
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-btn" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
-            <span>Do you offer refunds?</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="faq-panel" id="faq-5" hidden>
-            <p>Yes. If you&rsquo;re not satisfied, contact us within 14 days of purchase for a full refund. No questions asked.</p>
-          </div>
-        </div>
-        <div class="faq-item reveal">
-          <button class="faq-btn" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
-            <span>Is enterprise support dedicated?</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="faq-panel" id="faq-6" hidden>
-            <p>Yes. Enterprise customers get dedicated support with priority response times and a direct contact channel.</p>
-          </div>
-        </div>
-      </div>
+  <section class="docs" style="margin-top: 4rem;">
+    <div class="container glass docs-box reveal">
+      <h2>Questions?</h2>
+      <p>Contact us at <a href="mailto:sales@perfection-it.com">sales@perfection-it.com</a> for volume discounts, custom rule packs, or enterprise agreements.</p>
+      <a class="btn btn-outline" href="mailto:sales@perfection-it.com">Contact Sales</a>
     </div>
   </section>
 </main>
@@ -152,9 +124,9 @@
     </div>
     <nav aria-label="Footer">
       <a href="index.html">Home</a>
-      <a href="index.html#features">Features</a>
-      <a href="#pricing">Pricing</a>
-      <a href="index.html#docs">Docs</a>
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="docs.html">Docs</a>
       <a href="https://licensing.netspecforge.perfection-it.com/signin.html">Sign In</a>
     </nav>
     <p class="copy">&copy; <span id="year"></span> Perfection IT. ABN 25 839 782 423. All rights reserved.</p>
@@ -162,49 +134,41 @@
 </footer>
 
 <script>
-  (function () {
-    const ham = document.getElementById('hamburger');
-    const links = document.getElementById('nav-links');
-    const nav = document.querySelector('.nav');
-    if (ham && links) {
-      ham.addEventListener('click', () => {
-        const open = links.classList.toggle('open');
-        nav.classList.toggle('open', open);
-        ham.setAttribute('aria-expanded', String(open));
-      });
-      links.querySelectorAll('a').forEach((a) => {
-        a.addEventListener('click', () => {
-          links.classList.remove('open');
-          nav.classList.remove('open');
-          ham.setAttribute('aria-expanded', 'false');
-        });
-      });
-    }
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
-    document.querySelectorAll('.faq-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const expanded = btn.getAttribute('aria-expanded') === 'true';
-        const panel = document.getElementById(btn.getAttribute('aria-controls'));
-        btn.setAttribute('aria-expanded', String(!expanded));
-        if (panel) {
-          if (!expanded) {
-            panel.removeAttribute('hidden');
-            panel.style.maxHeight = panel.scrollHeight + 'px';
-            requestAnimationFrame(() => { panel.style.maxHeight = panel.scrollHeight + 'px'; });
-          } else {
-            panel.style.maxHeight = '0';
-            panel.addEventListener('transitionend', () => { panel.setAttribute('hidden', ''); }, { once: true });
-          }
-        }
-      });
+  // Mobile menu
+  const ham = document.getElementById('hamburger');
+  const links = document.getElementById('nav-links');
+  const nav = document.querySelector('.nav');
+  ham.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    nav.classList.toggle('open', open);
+    ham.setAttribute('aria-expanded', String(open));
+  });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    links.classList.remove('open');
+    nav.classList.remove('open');
+    ham.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (id.length > 1) {
+        const el = document.querySelector(id);
+        if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      }
     });
-  })();
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"264ba7a871bf460d8994c1c0d2b04d4f","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
