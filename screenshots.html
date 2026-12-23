@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="See NetSpecForge in action - screenshots of the network specification platform.">
+<meta name="description" content="Screenshots of the NetSpecForge desktop application.">
 <title>Screenshots | NetSpecForge</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,163 +11,65 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="nav">
   <div class="container nav-inner">
-    <a class="brand" href="index.html" aria-label="NetSpecForge home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M3 22 L14 4 L25 22 Z" stroke="#2563EB" stroke-width="2.2" fill="rgba(37,99,235,0.15)"/><circle cx="14" cy="14" r="2.2" fill="#2563EB"/></svg>
-      </span>
-      <span>NetSpecForge</span>
-    </a>
-    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-      <span></span><span></span><span></span>
-    </button>
+    <a class="brand" href="index.html" aria-label="NetSpecForge home"><span class="brand-mark" aria-hidden="true">N</span>NetSpecForge</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="nav-links">
-      <li><a href="index.html">Home</a></li>
       <li><a href="index.html#features">Features</a></li>
-      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="index.html#pricing">Pricing</a></li>
       <li><a href="docs.html">Docs</a></li>
-      <li><a href="https://licensing.netspecforge.perfection-it.com/signin.html">Sign In</a></li>
-      <li><a class="nav-cta" href="https://licensing.netspecforge.perfection-it.com/register.html">Sign Up</a></li>
+      <li class="nav-actions">
+        <a href="https://licensing.netspecforge.perfection-it.com/signin.html" class="btn btn-ghost">Sign In</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/register.html" class="btn btn-primary">Get License</a>
+      </li>
     </ul>
   </div>
 </header>
-
-<header class="hero">
-  <div class="container hero-inner">
-    <h1>Screenshots</h1>
-    <p>See NetSpecForge in action</p>
+<main id="main" class="container" style="padding:64px 24px 96px">
+  <div class="section-head">
+    <p class="eyebrow">Product tour</p>
+    <h2>Inside NetSpecForge</h2>
+    <p>Real views of the Windows desktop application. For step-by-step instructions, see the <a href="docs.html">documentation</a>.</p>
   </div>
-  <div class="hero-glow" aria-hidden="true"></div>
-</header>
-
-<main id="main">
-  <section class="gallery-section" aria-labelledby="gallery-heading">
-    <h2 id="gallery-heading" class="sr-only">Screenshot gallery</h2>
-    <img src="images/landing.png" alt="NetSpecForge landing" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/customers.png" alt="NetSpecForge customers" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/sites.png" alt="NetSpecForge sites" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/projects.png" alt="NetSpecForge projects" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/designs.png" alt="NetSpecForge designs" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/workspace.png" alt="NetSpecForge workspace" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/hardware.png" alt="NetSpecForge hardware" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/reports.png" alt="NetSpecForge reports" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/templates.png" alt="NetSpecForge templates" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/calculators.png" alt="NetSpecForge calculators" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/team.png" alt="NetSpecForge team" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/licence.png" alt="NetSpecForge licence" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <img src="images/settings.png" alt="NetSpecForge settings" style="width:100%;max-width:900px;display:block;margin:0 auto 16px;border-radius:8px">
-    <div class="gallery-grid" id="gallery" role="list"></div>
-  </section>
+  <div class="gallery">
+    <figure><img src="images/landing.png" alt="Dashboard" loading="lazy"><figcaption>Dashboard</figcaption></figure>
+    <figure><img src="images/workspace.png" alt="Design workspace" loading="lazy"><figcaption>Design workspace</figcaption></figure>
+    <figure><img src="images/calculators.png" alt="Calculators" loading="lazy"><figcaption>Sizing calculators</figcaption></figure>
+    <figure><img src="images/reports.png" alt="Reports" loading="lazy"><figcaption>Reports &amp; exports</figcaption></figure>
+    <figure><img src="images/customers.png" alt="Customers" loading="lazy"><figcaption>Customers</figcaption></figure>
+    <figure><img src="images/sites.png" alt="Sites" loading="lazy"><figcaption>Sites</figcaption></figure>
+    <figure><img src="images/projects.png" alt="Projects" loading="lazy"><figcaption>Projects</figcaption></figure>
+    <figure><img src="images/designs.png" alt="Designs" loading="lazy"><figcaption>Designs</figcaption></figure>
+    <figure><img src="images/hardware.png" alt="Hardware library" loading="lazy"><figcaption>Hardware library</figcaption></figure>
+    <figure><img src="images/templates.png" alt="Templates" loading="lazy"><figcaption>Templates</figcaption></figure>
+    <figure><img src="images/team.png" alt="Team" loading="lazy"><figcaption>Team</figcaption></figure>
+    <figure><img src="images/licence.png" alt="Licence" loading="lazy"><figcaption>Licence activation</figcaption></figure>
+    <figure><img src="images/settings.png" alt="Settings" loading="lazy"><figcaption>Settings</figcaption></figure>
+    <figure><img src="images/desktop.png" alt="Desktop workspace" loading="lazy"><figcaption>Desktop workspace</figcaption></figure>
+  </div>
 </main>
-
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" aria-hidden="true" tabindex="-1">
-  <div class="lightbox-content" id="lb-content">
-    <button class="lightbox-close" id="lb-close" aria-label="Close screenshot">&times;</button>
-    <div class="lightbox-thumb" id="lb-thumb"></div>
-    <div class="lightbox-info">
-      <h2 id="lb-title"></h2>
-      <p id="lb-desc"></p>
-    </div>
-  </div>
-</div>
-
 <footer class="footer">
-  <div class="container footer-inner">
-    <div>
-      <strong>NetSpecForge</strong>
-      <p>Network design, sizing and validation for modern infrastructure teams.</p>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">N</span>NetSpecForge</a>
+        <p>Network design, sizing and validation for modern infrastructure teams.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="docs.html">Docs</a>
+        <a href="screenshots.html">Screenshots</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/downloads.html">Downloads</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/signin.html">Sign In</a>
+      </nav>
     </div>
-    <nav aria-label="Footer">
-      <a href="index.html">Home</a>
-      <a href="index.html#features">Features</a>
-      <a href="pricing.html">Pricing</a>
-      <a href="docs.html">Docs</a>
-      <a href="https://licensing.netspecforge.perfection-it.com/signin.html">Sign In</a>
-    </nav>
-    <p class="copy">&copy; <span id="year"></span> Perfection IT. ABN 25 839 782 423. All rights reserved.</p>
+    <p class="copy">&copy; <span id="year"></span> Perfection IT Services. ABN 25 839 782 423. All rights reserved.</p>
   </div>
 </footer>
-
-<script>
-const shots=[
-  {label:"Landing",img:"images/landing.png",desc:"Overview of projects, recent activity, and key metrics.",color:"linear-gradient(135deg,#1e3a8a,#2563EB)"},
-  {label:"Customers",img:"images/customers.png",desc:"Customer registry with Melbourne HQ sample data.",color:"linear-gradient(135deg,#0f766e,#14b8a6)"},
-  {label:"Sites",img:"images/sites.png",desc:"Site hierarchy with Melbourne HQ network refresh.",color:"linear-gradient(135deg,#7c3aed,#a78bfa)"},
-  {label:"Projects",img:"images/projects.png",desc:"Project list with active Melbourne HQ Network Refresh.",color:"linear-gradient(135deg,#b45309,#f59e0b)"},
-  {label:"Designs",img:"images/designs.png",desc:"Design surface with Option A edge refresh.",color:"linear-gradient(135deg,#0e7490,#22d3ee)"},
-  {label:"Workspace",img:"images/workspace.png",desc:"Interactive network topology editor with drag-and-drop nodes.",color:"linear-gradient(135deg,#be123c,#f43f5e)"},
-  {label:"Hardware Library",img:"images/hardware.png",desc:"Searchable catalog of supported hardware and modules.",color:"linear-gradient(135deg,#3f6212,#84cc16)"},
-  {label:"Reports",img:"images/reports.png",desc:"Generate compliance and specification reports in one click.",color:"linear-gradient(135deg,#475569,#94a3b8)"},
-  {label:"Templates",img:"images/templates.png",desc:"Reusable network design templates and scenarios.",color:"linear-gradient(135deg,#7e22ce,#c084fc)"},
-  {label:"Calculators",img:"images/calculators.png",desc:"Built-in engineering calculators for capacity and sizing.",color:"linear-gradient(135deg,#1d4ed8,#60a5fa)"},
-  {label:"Team",img:"images/team.png",desc:"Invite members, assign roles, and manage permissions.",color:"linear-gradient(135deg,#92400e,#fbbf24)"},
-  {label:"Licence",img:"images/licence.png",desc:"Manage license keys and activation status.",color:"linear-gradient(135deg,#9d174d,#ec4899)"},
-  {label:"Settings",img:"images/settings.png",desc:"Workspace, profile, and integration settings.",color:"linear-gradient(135deg,#1e3a8a,#2563EB)"}
-];
-
-const gallery=document.getElementById('gallery');
-shots.forEach((s)=>{
-  const card=document.createElement('article');
-  card.className='glass card';
-  card.setAttribute('role','listitem');
-  card.tabIndex=0;
-  card.setAttribute('aria-label',s.label+' screenshot');
-  card.innerHTML=`
-    <div class="thumb" style="background:${s.color}">
-      ${s.img ? `<img src="${s.img}" alt="${s.label}" style="width:100%;height:100%;object-fit:cover;display:block">` : `<span aria-hidden="true">${s.icon||""}</span>`}
-    </div>
-    <div class="card-body">
-      <h3>${s.label}</h3>
-      <p>${s.desc}</p>
-    </div>`;
-  card.addEventListener('click',()=>openLightbox(s));
-  card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLightbox(s)}});
-  gallery.appendChild(card);
-});
-
-const ham=document.getElementById('hamburger');
-const navLinks=document.getElementById('nav-links');
-const nav=document.querySelector('.nav');
-if(ham&&navLinks){ham.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');nav.classList.toggle('open',open);ham.setAttribute('aria-expanded',String(open));}); navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');nav.classList.remove('open');ham.setAttribute('aria-expanded','false');}));}
-
-const lb=document.getElementById('lightbox');
-const lbContent=document.getElementById('lb-content');
-const lbThumb=document.getElementById('lb-thumb');
-const lbTitle=document.getElementById('lb-title');
-const lbDesc=document.getElementById('lb-desc');
-const lbClose=document.getElementById('lb-close');
-let lastFocus=null;
-function getFocusable(){return [...lbContent.querySelectorAll('button,a,[tabindex]:not([tabindex="-1"])')].filter(el=>!el.disabled);}
-function openLightbox(s){
-  lastFocus=document.activeElement;
-  lbThumb.style.background=s.color;
-  lbThumb.innerHTML=`<span aria-hidden="true">${s.icon}</span>`;
-  lbTitle.textContent=s.label;
-  lbDesc.textContent=s.desc;
-  lb.classList.add('active');
-  lb.setAttribute('aria-hidden','false');
-  lbClose.focus();
-}
-function closeLightbox(){
-  lb.classList.remove('active');
-  lb.setAttribute('aria-hidden','true');
-  if(lastFocus) lastFocus.focus();
-}
-lbClose.addEventListener('click',closeLightbox);
-lb.addEventListener('click',e=>{if(e.target===lb)closeLightbox()});
-document.addEventListener('keydown',e=>{
-  if(!lb.classList.contains('active')) return;
-  if(e.key==='Escape'){closeLightbox();return;}
-  if(e.key==='Tab'){
-    const f=getFocusable(); if(!f.length) return;
-    const first=f[0], last=f[f.length-1];
-    if(e.shiftKey && document.activeElement===first){e.preventDefault();last.focus();}
-    else if(!e.shiftKey && document.activeElement===last){e.preventDefault();first.focus();}
-  }
-});
-document.getElementById('year').textContent = new Date().getFullYear();
-</script>
+<script src="site.js"></script>
 </body>
 </html>

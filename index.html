@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="NetSpecForge — network design, sizing and validation tool for modern infrastructure teams.">
+<meta name="description" content="NetSpecForge — Windows desktop software for network design, sizing and 20-rule validation.">
 <title>NetSpecForge — Design it. Size it. Prove it.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,160 +15,192 @@
 
 <header class="nav">
   <div class="container nav-inner">
-    <a class="brand" href="index.html" aria-label="NetSpecForge home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M3 22 L14 4 L25 22 Z" stroke="#2563EB" stroke-width="2.2" fill="rgba(37,99,235,0.15)"/><circle cx="14" cy="14" r="2.2" fill="#2563EB"/></svg>
-      </span>
-      <span>NetSpecForge</span>
-    </a>
-    <nav aria-label="Primary">
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="index.html#features">Features</a></li>
-        <li><a href="index.html#pricing">Pricing</a></li>
-        <li><a href="index.html#docs">Docs</a></li>
-        <li><a href="https://licensing.netspecforge.perfection-it.com/signin.html" class="btn btn-ghost">Sign In</a></li>
-        <li><a href="https://licensing.netspecforge.perfection-it.com/register.html" class="btn btn-primary">Sign Up</a></li>
-      </ul>
-    </nav>
+    <a class="brand" href="index.html" aria-label="NetSpecForge home"><span class="brand-mark" aria-hidden="true">N</span>NetSpecForge</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html#features">Features</a></li>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="index.html#pricing">Pricing</a></li>
+      <li><a href="docs.html">Docs</a></li>
+      <li class="nav-actions">
+        <a href="https://licensing.netspecforge.perfection-it.com/signin.html" class="btn btn-ghost">Sign In</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/register.html" class="btn btn-primary">Get License</a>
+      </li>
+    </ul>
   </div>
 </header>
 
 <main id="main">
-  <section id="home" class="hero">
+  <section class="hero">
     <div class="container hero-inner">
-      <span class="eyebrow reveal">Network design, sizing &amp; validation</span>
-      <h1 class="reveal">Design it. <span class="accent">Size it.</span> Prove it.</h1>
-      <p class="subhead reveal">Network design, sizing and validation tool for modern infrastructure teams.</p>
-      <div class="hero-ctas reveal">
-        <a class="btn btn-primary btn-lg" href="https://licensing.netspecforge.perfection-it.com/signin.html">Sign In</a>
-        <a class="btn btn-outline btn-lg" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get License</a>
+      <span class="pill"><span class="pill-dot" aria-hidden="true"></span>Windows desktop app · One-time license</span>
+      <h1>Design it. <span class="accent">Size it.</span> Prove it.</h1>
+      <p class="subhead">Model your network, size every subnet and link, and prove the design with 20 built-in validation rules — all in one desktop application.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary btn-lg" href="https://licensing.netspecforge.perfection-it.com/register.html">Get a License</a>
+        <a class="btn btn-outline btn-lg" href="docs.html">Read the Docs</a>
       </div>
-      <div class="hero-stats reveal">
-        <div><strong>NET-001..020</strong><span>Rule coverage</span></div>
-        <div><strong>&lt;2s</strong><span>Validation run</span></div>
-        <div><strong>PDF + SVG</strong><span>Export formats</span></div>
+      <div class="hero-stats">
+        <div class="stat-tile"><strong>20 rules</strong><span>NET-001 to NET-020</span></div>
+        <div class="stat-tile"><strong>4 calculators</strong><span>VLSM, bandwidth, PoE, firewall</span></div>
+        <div class="stat-tile"><strong>PDF + SVG</strong><span>Export formats</span></div>
+        <div class="stat-tile"><strong>Windows</strong><span>Native desktop install</span></div>
       </div>
-    </div>
-    <div class="hero-glow" aria-hidden="true"></div>
-  </section>
-
-  <section id="features" class="features">
-    <div class="container">
-      <h2 class="section-title reveal">Everything you need to ship a network</h2>
-      <p class="section-sub reveal">From first sketch to final proof, one tool.</p>
-      <div class="grid features-grid">
-        <article class="card glass reveal"><h3>Rule Coverage NET-001..020</h3><p>20 built-in validation rules catch misconfigurations before they reach production.</p></article>
-        <article class="card glass reveal"><h3>VLSM Calculator</h3><p>Variable-length subnet masks with optimal block allocation and waste reporting.</p></article>
-        <article class="card glass reveal"><h3>Bandwidth Analysis</h3><p>Per-link utilisation, headroom and bottleneck detection across the topology.</p></article>
-        <article class="card glass reveal"><h3>Firewall Sizing</h3><p>Right-size appliances from policy and traffic models with growth margins.</p></article>
-        <article class="card glass reveal"><h3>PoE Budgeting</h3><p>Power-over-Ethernet budgets per switch with redundancy and headroom.</p></article>
-        <article class="card glass reveal"><h3>Failure Simulation</h3><p>Model link and node failures to validate resilience and failover paths.</p></article>
-        <article class="card glass reveal"><h3>PDF Reports</h3><p>Audit-ready reports with diagrams, tables and rule findings.</p></article>
-        <article class="card glass reveal"><h3>SVG Export</h3><p>Vector diagrams that stay crisp at any scale for docs and reviews.</p></article>
-      </div>
+      <figure class="showcase">
+        <div class="frame">
+          <div class="frame-bar"><span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>NetSpecForge — Dashboard</span></div>
+          <img src="images/landing.png" alt="NetSpecForge desktop dashboard showing customers, sites, designs and validation status" width="1600" height="1000">
+        </div>
+      </figure>
     </div>
   </section>
 
-  <section id="pricing" class="pricing">
+  <section id="features" class="section">
     <div class="container">
-      <h2 class="section-title reveal">Simple, honest pricing</h2>
-      <p class="section-sub reveal">Pick a plan. Upgrade anytime.</p>
-      <div class="grid pricing-grid">
-        <article class="card glass pricing-card reveal">
+      <div class="section-head">
+        <p class="eyebrow">Built for real infrastructure</p>
+        <h2>Everything you need to ship a network</h2>
+        <p>From the first topology sketch to the final evidence pack, NetSpecForge keeps design, sizing and validation together.</p>
+      </div>
+      <div class="bento">
+        <article class="tile glass wide">
+          <div class="tile-copy">
+            <div class="tile-icon" aria-hidden="true">✓</div>
+            <h3>20 Built-in Validation Rules</h3>
+            <p>Run NET-001 through NET-020 against your design. Every finding carries a severity level and a remediation hint, with a 0–100 engineering-readiness score.</p>
+            <ul>
+              <li>Link bottlenecks, IP conflicts and redundant paths</li>
+              <li>Severity-ranked findings with guidance</li>
+              <li>Validation panel directly in the workspace</li>
+            </ul>
+          </div>
+          <div class="tile-img"><img src="images/workspace.png" alt="NetSpecForge workspace with validation findings" loading="lazy"></div>
+        </article>
+        <article class="tile glass">
+          <div class="tile-copy">
+            <div class="tile-icon" aria-hidden="true">∑</div>
+            <h3>4 Sizing Calculators</h3>
+            <p>VLSM subnetting, end-to-end bandwidth, PoE budgets (802.3af/at/bt) and firewall appliance sizing in one place.</p>
+            <ul><li>Headroom and oversubscription modeling</li><li>Send calculated subnets into your design</li></ul>
+          </div>
+          <div class="tile-img"><img src="images/calculators.png" alt="NetSpecForge calculators page" loading="lazy"></div>
+        </article>
+        <article class="tile glass">
+          <div class="tile-copy">
+            <div class="tile-icon" aria-hidden="true">⚡</div>
+            <h3>Failure Simulation</h3>
+            <p>Remove a link, device or ISP circuit on a copy of your project and see how capacity and surviving paths respond.</p>
+            <ul><li>Combined impact analysis</li><li>Critical failure and worst-case capacity reporting</li></ul>
+          </div>
+          <div class="tile-img"><img src="images/designs.png" alt="NetSpecForge designs list" loading="lazy"></div>
+        </article>
+        <article class="tile glass">
+          <div class="tile-copy">
+            <div class="tile-icon" aria-hidden="true">▤</div>
+            <h3>PDF Reports &amp; SVG Export</h3>
+            <p>Generate an audit-ready PDF report with findings and sizing tables, and export your topology diagram as scalable SVG.</p>
+          </div>
+          <div class="tile-img"><img src="images/reports.png" alt="NetSpecForge reports page" loading="lazy"></div>
+        </article>
+        <article class="tile glass wide">
+          <div class="tile-copy">
+            <div class="tile-icon" aria-hidden="true">▦</div>
+            <h3>Structured Projects &amp; Hardware Library</h3>
+            <p>Organise customers, sites and projects; keep devices, links and hardware specifications tidy with versioned designs and reusable templates.</p>
+            <ul><li>Customers → Sites → Projects → Designs hierarchy</li><li>Hardware library with port and PoE specifications</li><li>Design templates and version snapshots</li></ul>
+          </div>
+          <div class="tile-img"><img src="images/hardware.png" alt="NetSpecForge hardware library" loading="lazy"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Workflow</p>
+        <h2>Three steps from sketch to proof</h2>
+      </div>
+      <div class="steps">
+        <div class="step glass"><div class="step-num">01</div><h3>Build the design</h3><p>Create a customer, site and project, then lay out devices and links in the visual workspace.</p></div>
+        <div class="step glass"><div class="step-num">02</div><h3>Size &amp; validate</h3><p>Use the VLSM, bandwidth, PoE and firewall calculators. Run all 20 rules and resolve severity-ranked findings.</p></div>
+        <div class="step glass"><div class="step-num">03</div><h3>Export the evidence</h3><p>Produce a PDF report and SVG topology diagram, then simulate failures to document resilience.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Licensing</p>
+        <h2>Buy once. Keep building.</h2>
+        <p>One-off licenses, no recurring subscription. Manage activations from the license portal.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card glass">
           <h3>Pro</h3>
-          <div class="price"><span class="currency">$</span>50<span class="period"> one-off</span></div>
+          <div class="price">$50 <small>one-off</small></div>
+          <p class="price-note">1 user seat · up to 3 activations</p>
           <ul>
             <li>Full rule coverage NET-001..020</li>
-            <li>VLSM, bandwidth, PoE, firewall sizing</li>
+            <li>VLSM, bandwidth, PoE and firewall calculators</li>
             <li>Failure simulation</li>
-            <li>PDF &amp; SVG export</li>
-            <li>1 user seat</li>
+            <li>PDF reports and SVG export</li>
           </ul>
-          <a class="btn btn-outline" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get License</a>
+          <a class="btn btn-outline" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get Pro</a>
         </article>
-        <article class="card glass pricing-card featured reveal">
-          <span class="badge">Most popular</span>
+        <article class="price-card glass featured">
+          <span class="badge">For teams</span>
           <h3>Enterprise</h3>
-          <div class="price"><span class="currency">$</span>200<span class="period"> one-off</span></div>
+          <div class="price">$200 <small>one-off</small></div>
+          <p class="price-note">Unlimited seats · up to 10 activations</p>
           <ul>
             <li>Everything in Pro</li>
-            <li>Unlimited seats</li>
-            <li>SSO &amp; RBAC</li>
+            <li>White-labelled reporting</li>
+            <li>API access</li>
             <li>Priority support</li>
-            <li>Custom rule packs</li>
           </ul>
-          <a class="btn btn-primary" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get License</a>
+          <a class="btn btn-primary" href="https://licensing.netspecforge.perfection-it.com/signin.html">Get Enterprise</a>
         </article>
       </div>
+      <p class="pricing-foot">Need help choosing? <a href="docs.html#getting-started">Read the getting started guide</a> or <a href="https://licensing.netspecforge.perfection-it.com/downloads.html">download the Windows installer</a>.</p>
     </div>
   </section>
 
-  <section id="docs" class="docs">
-    <div class="container glass docs-box reveal">
-      <h2>Documentation</h2>
-      <p>Guides, rule references and API docs for NetSpecForge.</p>
-      <a class="btn btn-outline" href="docs.html">Read the docs</a>
+  <section class="cta">
+    <div class="container">
+      <div class="cta-box glass">
+        <p class="eyebrow">Ready when you are</p>
+        <h2>Prove your next network design.</h2>
+        <p>Sign in to the license portal to create an account, activate your license and download the latest Windows installer.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary btn-lg" href="https://licensing.netspecforge.perfection-it.com/signin.html">Open License Portal</a>
+          <a class="btn btn-outline btn-lg" href="docs.html">View Documentation</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="container footer-inner">
-    <div>
-      <strong>NetSpecForge</strong>
-      <p>Network design, sizing and validation for modern infrastructure teams.</p>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">N</span>NetSpecForge</a>
+        <p>Network design, sizing and validation for modern infrastructure teams.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="docs.html">Docs</a>
+        <a href="docs.html#screenshots">Screenshots</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/downloads.html">Downloads</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/signin.html">Sign In</a>
+      </nav>
     </div>
-    <nav aria-label="Footer">
-      <a href="index.html">Home</a>
-      <a href="index.html#features">Features</a>
-      <a href="index.html#pricing">Pricing</a>
-      <a href="index.html#docs">Docs</a>
-      <a href="https://licensing.netspecforge.perfection-it.com/signin.html">Sign In</a>
-    </nav>
-    <p class="copy">&copy; <span id="year"></span> Perfection IT. ABN 25 839 782 423. All rights reserved.</p>
+    <p class="copy">&copy; <span id="year"></span> Perfection IT Services. ABN 25 839 782 423. All rights reserved.</p>
   </div>
 </footer>
-
-<script>
-  // Mobile menu
-  const ham = document.getElementById('hamburger');
-  const links = document.getElementById('nav-links');
-  const nav = document.querySelector('.nav');
-  ham.addEventListener('click', () => {
-    const open = links.classList.toggle('open');
-    nav.classList.toggle('open', open);
-    ham.setAttribute('aria-expanded', String(open));
-  });
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    links.classList.remove('open');
-    nav.classList.remove('open');
-    ham.setAttribute('aria-expanded', 'false');
-  }));
-
-  // Year
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Smooth scroll (native already via CSS, but enhance offset)
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', e => {
-      const id = a.getAttribute('href');
-      if (id.length > 1) {
-        const el = document.querySelector(id);
-        if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-      }
-    });
-  });
-
-  // Reveal on scroll
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
-  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"264ba7a871bf460d8994c1c0d2b04d4f","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script src="site.js"></script>
 </body>
 </html>
