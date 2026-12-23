@@ -211,9 +211,14 @@ summary { font-weight: 650; font-size: 1rem; padding: 0; list-style: none; }
 .docs code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .88em; background: rgba(96, 165, 250, .14); border: 1px solid var(--border); padding: 2px 6px; border-radius: 6px; color: #DBEAFE; }
 .docs .callout { padding: 16px 20px; border-radius: 14px; background: rgba(37, 99, 235, .12); border: 1px solid rgba(96, 165, 250, .32); margin: 18px 0; color: #DBEAFE; font-size: .93rem; }
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 20px; }
-.gallery figure { border-radius: 14px; overflow: hidden; border: 1px solid var(--border); background: var(--bg-deep); }
-.gallery figcaption { padding: 10px 14px; font-size: .86rem; color: var(--muted); border-top: 1px solid var(--border); }
-.gallery img { width: 100%; height: auto; }
+.gallery figure { border-radius: 14px; overflow: hidden; border: 1px solid var(--border); background: var(--bg-deep); display: flex; flex-direction: column; height: 100%; }
+.gallery figcaption { padding: 10px 14px; font-size: .86rem; color: var(--muted); border-top: 1px solid var(--border); margin-top: auto; }
+.gallery img { width: 100%; height: 220px; object-fit: cover; display: block; }
+.gallery figure:nth-child(even) img { height: 220px; }
+
+@media (max-width: 960px) {
+  .gallery { grid-template-columns: 1fr; }
+}
 
 @media (max-width: 960px) {
   .bento { grid-template-columns: repeat(2, 1fr); }
