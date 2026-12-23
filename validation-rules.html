@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Validation Rules NET-001..NET-020 | NetSpecForge</title>
+<meta name="description" content="The complete reference for all 20 NetSpecForge validation rules, from link-speed bottlenecks and subnet overlaps to LACP consistency and missing design data, with what each rule checks.">
+<link rel="canonical" href="https://netspecforge.perfection-it.com/validation-rules.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NetSpecForge">
+<meta property="og:title" content="Validation Rules NET-001..NET-020 | NetSpecForge">
+<meta property="og:description" content="The complete reference for all 20 NetSpecForge validation rules, from link-speed bottlenecks and subnet overlaps to LACP consistency and missing design data, with what each rule checks.">
+<meta property="og:url" content="https://netspecforge.perfection-it.com/validation-rules.html">
+<meta property="og:image" content="https://netspecforge.perfection-it.com/images/landing.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Validation Rules NET-001..NET-020 | NetSpecForge">
+<meta name="twitter:description" content="The complete reference for all 20 NetSpecForge validation rules, from link-speed bottlenecks and subnet overlaps to LACP consistency and missing design data, with what each rule checks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://netspecforge.perfection-it.com/index.html"},{"@type":"ListItem","position":2,"name":"Validation rules","item":"https://netspecforge.perfection-it.com/validation-rules.html"}]},{"@context":"https://schema.org","@type":"Organization","name":"Perfection IT Services","url":"https://netspecforge.perfection-it.com/","logo":"https://netspecforge.perfection-it.com/favicon.svg","contactPoint":{"@type":"ContactPoint","contactType":"support","telephone":"+61-2-0000-0000","email":"support@perfection-it.com"}}]</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html" aria-label="NetSpecForge home"><span class="brand-mark" aria-hidden="true">N</span>NetSpecForge</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li ><a href="features.html">Features</a></li>
+      <li aria-current="page"><a href="validation-rules.html">Rules</a></li>
+      <li ><a href="calculators.html">Calculators</a></li>
+      <li ><a href="index.html#pricing">Pricing</a></li>
+      <li ><a href="docs.html">Docs</a></li>
+      <li class="nav-actions">
+        <a href="https://licensing.netspecforge.perfection-it.com/signin.html" class="btn btn-ghost">Sign In</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/register.html" class="btn btn-primary">Get License</a>
+      </li></ul>
+  </div>
+</header>
+<main id="main">
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Validation rules</span></nav>
+      <p class="eyebrow">Rule reference</p>
+      <h1>All 20 validation rules</h1>
+      <p class="lede">NetSpecForge validates every design against NET-001..NET-020. Findings carry a severity and a remediation hint, and the validation panel links each result back to its source device or link.</p>
+      <div class="hero-ctas" style="justify-content:flex-start">
+        <a class="btn btn-primary" href="docs.html#validation">How validation works</a>
+        <a class="btn btn-outline" href="screenshots.html">See the validation panel</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Rules NET-001..NET-010</p>
+        <h2>Network &amp; link rules</h2>
+        <p>Coverage, capacity and addressing rules for links, ISPs, firewalls, VLANs and ports.</p>
+      </div>
+      <div class="rule-table glass">
+        <table>
+          <caption class="sr-only">Validation rules NET-001 to NET-010</caption>
+          <thead><tr><th scope="col">Rule</th><th scope="col">What it checks</th></tr></thead>
+          <tbody><tr><td class="mono">NET-001</td><td><strong>Link speed bottleneck</strong><br><span class="muted">Every traffic requirement must have a path that guarantees at least its required minimum capacity in both directions.</span></td></tr>
+<tr><td class="mono">NET-002</td><td><strong>Oversubscribed uplink</strong><br><span class="muted">A switch's access capacity must not exceed its uplink capacity by more than the declared oversubscription policy.</span></td></tr>
+<tr><td class="mono">NET-003</td><td><strong>Firewall undersized</strong><br><span class="muted">A firewall's security-enabled throughput must cover the offered load grown by the growth headroom policy.</span></td></tr>
+<tr><td class="mono">NET-004</td><td><strong>Insufficient ISP bandwidth</strong><br><span class="muted">Demand routed across an ISP circuit must stay within its committed down and up rates.</span></td></tr>
+<tr><td class="mono">NET-005</td><td><strong>Missing default gateway</strong><br><span class="muted">Subnets and VLANs must name a gateway device that exists, and a subnet holding routed addresses must declare one.</span></td></tr>
+<tr><td class="mono">NET-006</td><td><strong>IP subnet overlap</strong><br><span class="muted">No two subnets or VLAN subnet CIDRs may share addresses.</span></td></tr>
+<tr><td class="mono">NET-007</td><td><strong>VLAN unavailable across path</strong><br><span class="muted">A tagged traffic requirement's VLAN must be carried by every interface on its path.</span></td></tr>
+<tr><td class="mono">NET-008</td><td><strong>MTU mismatch</strong><br><span class="muted">A path should present a single MTU so frames are not dropped at the smallest one.</span></td></tr>
+<tr><td class="mono">NET-009</td><td><strong>PoE budget exceeded</strong><br><span class="muted">PoE demand on a switch must leave the declared headroom against its published budget.</span></td></tr>
+<tr><td class="mono">NET-010</td><td><strong>Port capacity exceeded</strong><br><span class="muted">One interface terminates at most one link, and a device cannot carry more links than its published port count.</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Rules NET-011..NET-020</p>
+        <h2>Design &amp; redundancy rules</h2>
+        <p>Topology redundancy, link compatibility, growth headroom and data completeness.</p>
+      </div>
+      <div class="rule-table glass">
+        <table>
+          <caption class="sr-only">Validation rules NET-011 to NET-020</caption>
+          <thead><tr><th scope="col">Rule</th><th scope="col">What it checks</th></tr></thead>
+          <tbody><tr><td class="mono">NET-011</td><td><strong>Insufficient spare ports</strong><br><span class="muted">Every device must keep the declared percentage of its ports spare.</span></td></tr>
+<tr><td class="mono">NET-012</td><td><strong>Single point of failure</strong><br><span class="muted">Critical transit devices must not have a single link.</span></td></tr>
+<tr><td class="mono">NET-013</td><td><strong>WAN redundancy failed</strong><br><span class="muted">A declared WAN-redundancy requirement needs at least two circuits.</span></td></tr>
+<tr><td class="mono">NET-014</td><td><strong>LACP model inconsistency</strong><br><span class="muted">LACP members must be homogeneous and terminate on one logical peer.</span></td></tr>
+<tr><td class="mono">NET-015</td><td><strong>Security performance bottleneck</strong><br><span class="muted">A firewall's security throughput must not be below its adjacent link capacity.</span></td></tr>
+<tr><td class="mono">NET-016</td><td><strong>VPN capacity undersized</strong><br><span class="muted">A security device must support the required VPN tunnels and throughput.</span></td></tr>
+<tr><td class="mono">NET-017</td><td><strong>Growth headroom insufficient</strong><br><span class="muted">A path must keep the declared growth headroom above its peak.</span></td></tr>
+<tr><td class="mono">NET-018</td><td><strong>Invalid interface connection</strong><br><span class="muted">Every link must terminate on real, distinct interfaces.</span></td></tr>
+<tr><td class="mono">NET-019</td><td><strong>Unsupported/incompatible link configuration</strong><br><span class="muted">Link speed, duplex, media and MTU must be compatible at both ends.</span></td></tr>
+<tr><td class="mono">NET-020</td><td><strong>Missing design information</strong><br><span class="muted">Required capacity, model and VLAN data must be present.</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <div class="two-col">
+        <div>
+          <div class="section-head text-left" style="margin:0 0 24px">
+            <p class="eyebrow">Reading a result</p>
+            <h2>How validation works</h2>
+          </div>
+          <ul>
+            <li>Open <strong>Workspace</strong> and switch to the <strong>Validation</strong> tab. The panel lists every finding with its rule ID, severity and remediation hint.</li>
+            <li>Filter by rule ID or severity and jump to the affected device or link in the topology.</li>
+            <li>Fix the underlying design and re-run validation to refresh the result.</li>
+            <li>The 0–100 score is an internal engineering-readiness indicator. It is not a compliance certification or industry attestation.</li>
+          </ul>
+        </div>
+        <figure class="card glass">
+          <img src="images/workspace.png" alt="NetSpecForge workspace showing the validation panel" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">N</span>NetSpecForge</a>
+        <p>Network design, sizing and validation for modern infrastructure teams.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="features.html">Features</a>
+        <a href="validation-rules.html">Rules</a>
+        <a href="calculators.html">Calculators</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="docs.html">Docs</a>
+        <a href="screenshots.html">Screenshots</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/downloads.html">Downloads</a>
+        <a href="https://licensing.netspecforge.perfection-it.com/signin.html">Sign In</a>
+      </nav>
+    </div>
+    <p class="copy">&copy; <span id="year"></span> Perfection IT Services. ABN 25 839 782 423. All rights reserved.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
