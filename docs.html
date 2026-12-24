@@ -49,7 +49,8 @@
       <a href="#failure">5. Failure simulation</a>
       <a href="#exports">6. Reports &amp; exports</a>
       <a href="#automation">7. Automation &amp; readiness</a>
-      <a href="#troubleshooting">8. Troubleshooting</a>
+      <a href="#operations">8. Wi-Fi, review &amp; operations</a>
+      <a href="#troubleshooting">9. Troubleshooting</a>
       <a href="#screenshots">Screenshots</a>
     </nav>
 
@@ -124,10 +125,28 @@
         <p>Generate Cisco IOS-XE, Arista EOS, Fortinet and generic device configs plus a cable-schedule CSV, bundled into a single ZIP. Secrets are emitted as placeholders only.</p>
         <h3>Publish-readiness checklist</h3>
         <p>Before handover, verify WAN redundancy, internet bandwidth, spare ports, PoE headroom, oversubscription, IP/VLAN plans, device naming and link integrity — with remediation hints and a CSV export.</p>
+        <h3>Inventory &amp; IaC export</h3>
+        <p>Export devices as NetBox CSV, Ansible inventory, or NAPALM JSON. Import discovered inventory from SNMP/LLDP CSV or cloud topology JSON (AWS/Azure/GCP shapes).</p>
+      </section>
+
+      <section id="operations">
+        <h2>8. Wi-Fi, review &amp; operations</h2>
+        <h3>Wi-Fi RF planner (heuristic)</h3>
+        <p>Estimate AP count and preview an FSPL-based heatmap (2.4/5/6 GHz) with wall attenuation. Export heatmap CSV. Planning heuristic only — not a site survey.</p>
+        <h3>Floor-plan scale &amp; cable length</h3>
+        <p>Set a pixels-to-meters scale on floor plans to estimate cable runs and flag copper (&gt;100 m) / fiber length limits.</p>
+        <h3>Design review &amp; approval</h3>
+        <p>Record draft / in-review / approved / changes-requested decisions per design with reviewer and comment history.</p>
+        <h3>Failure-impact analysis</h3>
+        <p>Simulate a device or link failure to see affected devices/links, disconnected components, and a blast-radius summary; export a markdown report.</p>
+        <h3>Patch/port completeness &amp; audit trail</h3>
+        <p>Port connection status (complete/incomplete/empty), cross-rack link tracing, cable-length warnings, and a per-design audit trail (who/what/when) with object diffs.</p>
+        <h3>BOM cost estimate &amp; inventory export</h3>
+        <p>Costed BOM lines with editable unit costs, missing-price flags, CSV/quote export. Inventory exports: NetBox CSV, Ansible inventory, NAPALM JSON.</p>
       </section>
 
       <section id="troubleshooting">
-        <h2>7. Troubleshooting</h2>
+        <h2>9. Troubleshooting</h2>
         <ul>
           <li><strong>License not activating</strong>: check the account email and that activation slots are available in the license portal; re-enter the key on the Licence page.</li>
           <li><strong>Update fails</strong>: download the latest installer directly from <a href="https://licensing.netspecforge.perfection-it.com/downloads.html">Downloads</a>.</li>
